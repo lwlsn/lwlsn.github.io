@@ -22,7 +22,7 @@ You can check it out [here](https://lwlsn.github.io/digital-shelves/)
 
 In February, one nice thing I did was running a workshop at the Creative Computing Institute getting students interested in live coding! We have a Sony Verona LED wall which was really nice to plug in and play on. 
 
-`![Large curved black screen, with ](assets/blog/feb2026.jpg)`
+![Large curved black screen, with green code text](assets/blog/feb2026.jpg)
 
 
 <!-- This is the first post on the new blog. Delete or edit it.
