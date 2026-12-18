@@ -1,51 +1,158 @@
-/* Neutral starter styles. Replace or delete once the blog should pick up
-   your existing site's look (see head.html). */
-:root {
-  --bg: #fff;
-  --fg: #1a1a1a;
-  --muted: #666;
-  --link: #0b57d0;
-  --rule: #e3e3e3;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #151515; --fg: #eaeaea; --muted: #9a9a9a; --link: #8ab4f8; --rule: #333; }
+/* Blog styles, matched to the main site's look.
+   Fonts are loaded here so blog pages work on their own; delete this line
+   if your head.html already loads Orbitron and Ubuntu. */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron&family=Ubuntu&display=swap');
+
+html, button, input, select, textarea {
+    font-family: 'Ubuntu', sans-serif;
 }
 
 body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--fg);
-  font: 18px/1.6 Georgia, "Times New Roman", serif;
-}
-a { color: var(--link); }
-
-.site-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  padding: 1rem 1.25rem;
-  border-bottom: 1px solid var(--rule);
-  font-family: system-ui, sans-serif;
-  font-size: 0.9rem;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #000000, #3e3d3d);
+    background-color: #121212;
+    background-attachment: fixed;
+    font-family: 'Ubuntu', sans-serif;
+    color: #FFFFFF;
 }
 
+img { border: none; }
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: normal;
+    letter-spacing: 1px;
+    text-align: left;
+    color: #FFFFFF;
+}
+
+/* Text */
+p, address, dl {
+    line-height: 160%;
+    text-align: left;
+    margin-top: 0.75em;
+    margin-bottom: 1.25em;
+    width: auto;
+}
+
+ul, ol, pre {
+    text-align: left;
+    width: auto;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+li {
+    width: auto;
+    text-align: left;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+    color: #323bcf;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Navigation (same as the main site) */
+nav ul {
+    font-family: 'Orbitron', sans-serif;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #2a03db;
+    color: white;
+}
+
+/* Blog layout */
 main.blog {
-  max-width: 40rem;
-  margin: 0 auto;
-  padding: 2rem 1.25rem 4rem;
+    max-width: 46rem;
+    margin-left: 20px;
+    margin-right: 100px;
+    padding: 20px;
 }
 
-h1 { line-height: 1.2; }
-.meta { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.85rem; }
-.tag { border: 1px solid var(--rule); border-radius: 3px; padding: 0 0.35rem; margin-right: 0.25rem; }
+.meta {
+    color: #b3b3b3;
+    font-size: 0.85rem;
+}
 
-.post-list { list-style: none; padding: 0; }
-.post-list li { margin: 0 0 1.75rem; }
-.post-list .post-title { font-size: 1.25rem; font-weight: 600; text-decoration: none; }
-.post-list .post-title:hover { text-decoration: underline; }
-.post-list p { margin: 0.25rem 0 0; }
+.tag {
+    border: 1px solid #333;
+    border-radius: 3px;
+    padding: 0 0.35rem;
+    margin-right: 0.25rem;
+}
 
-.post img { max-width: 100%; height: auto; }
-.post pre { overflow-x: auto; padding: 0.75rem 1rem; border: 1px solid var(--rule); border-radius: 4px; font-size: 0.85rem; }
-.post code { font-size: 0.9em; }
-.post .back { margin-top: 3rem; font-family: system-ui, sans-serif; font-size: 0.9rem; }
+/* Blog index */
+.post-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.post-list li {
+    margin: 0 0 1.75rem;
+}
+
+.post-list .post-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.25rem;
+    letter-spacing: 1px;
+}
+
+.post-list p {
+    margin: 0.25rem 0 0;
+}
+
+/* Single post */
+.post img {
+    max-width: 100%;
+    height: auto;
+}
+
+.post pre {
+    overflow-x: auto;
+    padding: 0.75rem 1rem;
+    background-color: #151515;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
+
+.post code {
+    font-size: 0.9em;
+}
+
+.post .back {
+    margin-top: 3rem;
+}
+
+/* Small screens: drop the wide right margin */
+@media (max-width: 700px) {
+    main.blog {
+        margin-right: 20px;
+    }
+}
