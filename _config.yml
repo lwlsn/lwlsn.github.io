@@ -1,0 +1,10 @@
+# Minimal config for adding a blog to an existing hand-written site.
+# If you already have a _config.yml, just merge the lines you need.
+title: Lizzie Wilson
+url: https://lwlsn.github.io
+
+# Posts live at /blog/2026/12/18/post-title/
+permalink: /blog/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed   # gives you an RSS feed at /feed.xml

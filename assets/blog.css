@@ -1,0 +1,51 @@
+/* Neutral starter styles. Replace or delete once the blog should pick up
+   your existing site's look (see head.html). */
+:root {
+  --bg: #fff;
+  --fg: #1a1a1a;
+  --muted: #666;
+  --link: #0b57d0;
+  --rule: #e3e3e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151515; --fg: #eaeaea; --muted: #9a9a9a; --link: #8ab4f8; --rule: #333; }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 18px/1.6 Georgia, "Times New Roman", serif;
+}
+a { color: var(--link); }
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+}
+
+main.blog {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1 { line-height: 1.2; }
+.meta { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.85rem; }
+.tag { border: 1px solid var(--rule); border-radius: 3px; padding: 0 0.35rem; margin-right: 0.25rem; }
+
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin: 0 0 1.75rem; }
+.post-list .post-title { font-size: 1.25rem; font-weight: 600; text-decoration: none; }
+.post-list .post-title:hover { text-decoration: underline; }
+.post-list p { margin: 0.25rem 0 0; }
+
+.post img { max-width: 100%; height: auto; }
+.post pre { overflow-x: auto; padding: 0.75rem 1rem; border: 1px solid var(--rule); border-radius: 4px; font-size: 0.85rem; }
+.post code { font-size: 0.9em; }
+.post .back { margin-top: 3rem; font-family: system-ui, sans-serif; font-size: 0.9rem; }

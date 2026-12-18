@@ -1,24 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Blog</title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Ubuntu&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="/assets/ascii-art.png">
-</head>
-<body>
+---
+layout: default
+title: Blog
+---
+<h1>Blog</h1>
 
-<body>
-    <h1>Blog</h1>
-    <ul>
-        <li><a href="/blog/2024-03-18.md/">My First Blog Post</a></li>
-        <!-- Add more blog posts here -->
-    </ul>
+<ul class="post-list">
+  {% for post in site.posts %}
+    <li>
+      <a class="post-title" href="{{ post.url }}">{{ post.title }}</a>
+      <span class="meta">{{ post.date | date: "%-d %B %Y" }}</span>
+      {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>{% endif %}
+    </li>
+  {% else %}
+    <li>No posts yet.</li>
+  {% endfor %}
+</ul>
 
-
-</body>
-</html>
+<p class="meta"><a href="/feed.xml">RSS feed</a></p>
