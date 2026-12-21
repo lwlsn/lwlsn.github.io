@@ -22,12 +22,12 @@ Overall, I'm enjoying hand-building custom websites and want to do more of this 
 
 In February, one nice thing I did was running a workshop at the Creative Computing Institute getting students interested in live coding! We have a Sony Verona LED wall which was really nice to plug in and play on. 
 
-![Large curved black screen, with green code text](/assets/blog/feb2026.jpg)
+![Large curved black screen, with green code text]({{ '/assets/blog/2026-feb.jpg' | relative_url }})
 
 I always find these workshops super rewarding, and with the renewed interest in live coding through the combination of the accessibility of Strudel as a web-based platform and its taking off on platforms like TikTok, we've had a LOT more students requesting workshops on live coding than when I started.. Nice to see!
 
 
-![More alt text](/assets/blog/feb2026-2.jpg)
+![More alt text]({{ '/assets/blog/2026-feb2.jpg' | relative_url }})
 
 
 ## March 

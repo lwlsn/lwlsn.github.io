@@ -89,9 +89,9 @@ nav ul li a:hover {
 
 /* Blog layout */
 main.blog {
-    max-width: 46rem;
+    max-width: none;
     margin-left: 20px;
-    margin-right: 100px;
+    margin-right: 50px;
     padding: 20px;
 }
 
