@@ -130,7 +130,7 @@ main.blog {
 /* Single post */
 .post img {
     width: auto;
-    max-width: 100%;
+    max-width: 50%;
     height: auto;
 }
 

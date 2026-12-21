@@ -15,6 +15,9 @@ I did start a new side-project in January, collecting month-by-month everything 
 
 You can check it out [here](https://lwlsn.github.io/digital-shelves/)
 
+
+![Rows of CD images as monthly playlists]({{ '/assets/blog/2026-jan.png' | relative_url }})
+
 Overall, I'm enjoying hand-building custom websites and want to do more of this in 2027! 
 
 
@@ -34,19 +37,18 @@ I always find these workshops super rewarding, and with the renewed interest in 
 
 March was a little slower, professionally. I did enjoy a nice outing with my MRes students to the [Klára Hosnedlová - Echoes](https://www.whitecube.com/gallery-exhibitions/kl%C3%A1ra-hosnedlov%C3%A1-bermondsey-2026) exhibition at White Cube Bermondsey. I really enjoyed these woven, evocative pieces:
 
-![Thread painting of fingers producing dark marks](/assets/2026-march.jpg)
+![Thread painting of fingers producing dark marks]({{ '/assets/blog/2026-march.jpg' | relative_url }})
 
 We also attempted to visit [Joe Moss - Automated Fantasy Procedure](https://www.mattsgallery.org/exhibitions/automated-fantasy-procedure) but the drones were malfunctioning at that exact moment, and we had to make it back in time for class in the afternoon. 
 
 Personally, I also took some time off during the Term break, and went to visit South Africa for the first time, meeting a lot of my partner's lovely extended family and driving around  with insane views like this:
 
-![Highway, pink sunset and soft-mountains in the distance](/assets/2026-march2.jpg)
+![Highway, pink sunset and soft-mountains in the distance]({{ '/assets/blog/2026-march2.jpg' | relative_url }})
 
 (The highways were so quiet at points that you could park the car and stand in the middle and get shots like this..)
 
 
 ## April
-
 
 One of my favourite things I got up to in April, was getting invited to a two-day workshop organised by [Alex McLean](https://thentrythis.org/about/alex-mclean/) and [Wataru Uegaki](https://edwebprofiles.ed.ac.uk/profile/wataru-uegaki) on "Natural Language as Heritage Code". 
 
@@ -56,7 +58,7 @@ We also questioned some of the assumptions built into programming languages: why
 
 There were a lot of open-ended research questions that emerged, that I'd still like to further explore.
 
-
+## May
 
 
 
