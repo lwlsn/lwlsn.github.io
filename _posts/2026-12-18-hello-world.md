@@ -60,6 +60,40 @@ There were a lot of open-ended research questions that emerged, that I'd still l
 
 ## May
 
+In May, myself and colleagues - [Teo Danneman](https://researchers.arts.ac.uk/3148-teo-dannemann) and [Wenshu Zhang](https://researchers.arts.ac.uk/2841-wenshu-zhang) - at the Creative Computing Institute applied for and received some small internal funding to run the inaugral "Most Stupid Hackathon". 
+
+The premise was loosely based on similar hackathons that have been run, where the brief is to make useless, pointless technological interventions. We mostly encourage students to think about creating a project to fulfil a brief as part of their studies, and wanted to use this as a space to work with technology without any demands, other than making the most stupid and useless stuff possible.
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe
+    src="https://www.youtube.com/embed/6klaf5TIY5I"
+    title="YouTube video player"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+</div>
+
+Overall, the day was a lot of fun and nice to see different cohorts of masters students come together and make stupid stuff. We had lots of weird and wonderful things made, from crochet transhumanist head-wear, to goat-to-human translation. Me and Teo also made our own contribution, which we called 'shit hitting the fan' - with piezos triggering when our respective far-right leaders from UK and Chile hit each other on a fan, and turned it into a sound installation:
+
+![Fan with cutout of Nigel Farage and José Antonio Kast]({{ '/assets/blog/2026-may.png' | relative_url }})
+
+
+I also played a fun hybrid live set DJ x Live Coding Set for Quantum Platform [Moth](https://mothquantum.com/)
+I originally did the DJ X Live Coding format to crossover where they wanted a longer set for the night, however had a lot of fun working between the two mediums. It's something I tried out last year on Brussel's [Kiosk Radio](https://youtu.be/90nvx_18h_0) so it was fun to have another go.. I use a little custom piece of code for the tempo sync that was made for a performance Alex McLean and I did for XCOAX conference too, and working with longer form audio I can improvise bits on top. I also then transitioned into a live set after just for a bit more fun.
+
+![Computer laptop next to CDJs and audience]({{ '/assets/blog/2026-may3.jpg' | relative_url }})
+
+
+I also gave another live coding workshop at Winchester School of Art. This is the second year consecutively that I've done this and the students are always really engaged and interested! At the end of the workshop did a group jam that devolved into chaos which is always great to see. 
+
+
+I was also co-authoring this book chapter on "Human-Centered AI in Arts" with some other colleagues at the Creative Computing Institute: https://link.springer.com/rwe/10.1007/978-981-95-3658-0_86 -- hope to add a non-paywalled version soon!
+
+
+It was also my cat Vince's 18th birthday, so here he is having his first legal drink:
+
+![Black cat licking lips next to can of beer]({{ '/assets/blog/2026-may2.jpg' | relative_url }})
 
 
 
