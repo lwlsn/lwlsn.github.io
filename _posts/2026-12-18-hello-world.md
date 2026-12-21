@@ -64,7 +64,7 @@ In May, myself and colleagues - [Teo Danneman](https://researchers.arts.ac.uk/31
 
 The premise was loosely based on similar hackathons that have been run, where the brief is to make useless, pointless technological interventions. We mostly encourage students to think about creating a project to fulfil a brief as part of their studies, and wanted to use this as a space to work with technology without any demands, other than making the most stupid and useless stuff possible.
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+<div style="display: block; width: 100%; position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
   <iframe
     src="https://www.youtube.com/embed/6klaf5TIY5I"
     title="YouTube video player"
