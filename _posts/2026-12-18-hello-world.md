@@ -22,22 +22,44 @@ Overall, I'm enjoying hand-building custom websites and want to do more of this 
 
 In February, one nice thing I did was running a workshop at the Creative Computing Institute getting students interested in live coding! We have a Sony Verona LED wall which was really nice to plug in and play on. 
 
-![Large curved black screen, with green code text](assets/blog/feb2026.jpg)
+![Large curved black screen, with green code text](/assets/blog/feb2026.jpg)
 
 I always find these workshops super rewarding, and with the renewed interest in live coding through the combination of the accessibility of Strudel as a web-based platform and its taking off on platforms like TikTok, we've had a LOT more students requesting workshops on live coding than when I started.. Nice to see!
 
 
-![More alt text](assets/blog/feb2026-2.jpg)
+![More alt text](/assets/blog/feb2026-2.jpg)
 
 
 ## March 
 
 March was a little slower, professionally. I did enjoy a nice outing with my MRes students to the [Klára Hosnedlová - Echoes](https://www.whitecube.com/gallery-exhibitions/kl%C3%A1ra-hosnedlov%C3%A1-bermondsey-2026) exhibition at White Cube Bermondsey. I really enjoyed these woven, evocative pieces:
 
-![Thread painting of fingers producing dark marks](assets/2026-march.jpg)
+![Thread painting of fingers producing dark marks](/assets/2026-march.jpg)
+
+We also attempted to visit [Joe Moss - Automated Fantasy Procedure](https://www.mattsgallery.org/exhibitions/automated-fantasy-procedure) but the drones were malfunctioning at that exact moment, and we had to make it back in time for class in the afternoon. 
+
+Personally, I also took some time off during the Term break, and went to visit South Africa for the first time, meeting a lot of my partner's lovely extended family and driving around  with insane views like this:
+
+![Highway, pink sunset and soft-mountains in the distance](/assets/2026-march2.jpg)
+
+(The highways were so quiet at points that you could park the car and stand in the middle and get shots like this..)
 
 
-## April 
+## April
+
+
+One of my favourite things I got up to in April, was getting invited to a two-day workshop organised by [Alex McLean](https://thentrythis.org/about/alex-mclean/) and [Wataru Uegaki](https://edwebprofiles.ed.ac.uk/profile/wataru-uegaki) on "Natural Language as Heritage Code". 
+
+The discussions centered around the relationship between natural languages, programming languages and artistic expression, asking whether they can be understood through a shared perspective. Across a series of talks, we explored the unexpected connections between coding, natural language, music, dance and poetry. From Senegalese drum languages and konnakol to choreographic scores and executable poetry, we discussed how meaning can emerge throughout these perspectives. 
+
+We also questioned some of the assumptions built into programming languages: why should things always be efficient, unambiguous or syntactically correct? What might coding look like if we made more room for spontaneity, play and not-knowing?
+
+There were a lot of open-ended research questions that emerged, that I'd still like to further explore.
+
+
+
+
+
 
 
 <!-- This is the first post on the new blog. Delete or edit it.
